@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794452930887,
+      "tag": "0000_youthful_elektra",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794454669253,
+      "tag": "0001_material_hellfire_club",
+      "breakpoints": true
+    }
+  ]
+}
